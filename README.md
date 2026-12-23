@@ -27,10 +27,9 @@ Windows is not supported.
 
 ## What to expect on a Mac
 
-The Mac version is newer than the Linux one. It reads windows, presses buttons, fills in fields, uses menus and opens apps, also in a window behind the one you are in. It cannot yet:
+The Mac version is newer than the Linux one. It reads windows, presses buttons, fills in fields, uses menus and opens apps, also in a window behind the one you are in. It can save a task as a script and run it again with other values; `hyprclaw scripts` lists what it saved. It cannot yet:
 
 - take pictures of a window, or work in an app that shows its contents only as a picture
-- save a task as a script and run it again
 - ask you for a password or an answer on screen
 - check its own set-up, as `hyprclaw doctor` does on Linux
 

@@ -125,7 +125,7 @@ put() {
 
 uninstall() {
 	[ -e "$dir/hyprclaw" ] || fail "there is no hyprclaw in $dir"
-	rm -f "$dir/hyprclaw" "$dir/hyprclaw-halo"
+	rm -f "$dir/hyprclaw" "$dir/hyprclaw-dash" "$dir/hyprclaw-halo"
 	say "Removed hyprclaw from $dir."
 	say "AI apps it was added to still list it. For Claude Code: claude mcp remove -s user hyprclaw"
 	say "For Codex: codex mcp remove hyprclaw"
@@ -180,6 +180,11 @@ main() {
 	mkdir -p "$dir"
 	put "$new/hyprclaw" hyprclaw
 	say "Installed $dir/hyprclaw"
+	# Not in the downloads up to 0.2.0.
+	if [ -e "$new/hyprclaw-dash" ]; then
+		put "$new/hyprclaw-dash" hyprclaw-dash
+		say "Installed $dir/hyprclaw-dash, the dashboard: it shows what agents did, on this computer only"
+	fi
 
 	if [ "${on%%-*}" = linux ]; then
 		if [ "$setup" = 1 ]; then
